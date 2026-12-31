@@ -2,8 +2,6 @@
 
 Classification of Kepler Objects of Interest (KOIs) from 10 transit and stellar features, comparing three models and using SHAP values to study how the best one makes decisions.
 
-![Transit method](docs/transit_method_en.png)
-
 ## Problem
 
 NASA's Kepler telescope searched for exoplanets using the transit method. Each transit-like signal is a KOI, labeled `CONFIRMED`, `CANDIDATE` or `FALSE POSITIVE`. The cumulative catalog used here has 9,564 KOIs, 2,748 of them confirmed planets.
@@ -36,7 +34,6 @@ XGBoost correctly classifies 94% of false positives and 91% of confirmed planets
 
 The most influential features are `koi_prad`, `koi_model_snr` and `koi_period`.
 
-![SHAP clusters](docs/umap_clusters_en.png)
 
 False-positive clusters match rejection types (eclipsing binaries and non-transit-like signals). Errors are concentrated in the mixed region.
 
@@ -51,16 +48,7 @@ pip install -r requirements.txt
 jupyter notebook NOTEBOOK_NAME.ipynb
 ```
 
-## Future work
-
-- Apply the log transform in the neural network.
-- Use the analysis on `CANDIDATE` objects to prioritize follow-up.
-- Incorporate light curves.
-
 ## Poster
 
 ![Project poster](docs/poster.png)
 
-## Authors
-
-Francisco Trumper and Lara Royan, Universidad de San Andrés.
