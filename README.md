@@ -41,12 +41,6 @@ False-positive clusters match rejection types (eclipsing binaries and non-transi
 
 [NASA Exoplanet Archive](https://exoplanetarchive.ipac.caltech.edu/), KOI cumulative table. The dataset is not included in this repository: download it and place it in `data/`.
 
-## How to run
-
-```bash
-pip install -r requirements.txt
-jupyter notebook modelos.ipynb
-```
 
 ## Poster
 
