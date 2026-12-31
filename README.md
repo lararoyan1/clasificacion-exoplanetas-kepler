@@ -44,5 +44,6 @@ False-positive clusters match rejection types (eclipsing binaries and non-transi
 
 ## Poster
 
-![Project poster](docs/poster.png)
+![Project poster](docs/Poster- Final Version.pdf)
+
 
