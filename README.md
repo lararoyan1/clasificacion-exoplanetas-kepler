@@ -45,7 +45,7 @@ False-positive clusters match rejection types (eclipsing binaries and non-transi
 
 ```bash
 pip install -r requirements.txt
-jupyter notebook NOTEBOOK_NAME.ipynb
+jupyter notebook modelos.ipynb
 ```
 
 ## Poster
